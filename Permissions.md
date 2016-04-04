@@ -13,6 +13,7 @@
 * `mrtp.util.toggle` - Allows to toggle worlds
 * `mrtp.util.list` - List the current status of all worlds
 * `mrtp.util.reload` - Allows to reload the plugin
+* `mrtp.util.cretae` - Allows to create [RandomTP]-signs
 
 ##### Permission Packages
 * `mrtp.player` - includes teleport via signs and command
