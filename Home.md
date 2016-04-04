@@ -5,8 +5,8 @@ MRTP is an advanced RandomTeleport Plugin. You can add multiple worlds and choos
 * Installation
 * Configuration
 * Modes
-* Commands
-* Permissions
+* [Commands](https://github.com/steuerungc/mrtp/wiki/commands)
+* [Permissions](https://github.com/steuerungc/mrtp/wiki/permissions)
 
 #### Any Issues? Need Help?
 If you note any issues please refer to the GitHub Issue-Tracker. 
