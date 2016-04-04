@@ -1,3 +1,4 @@
+##### Table of Content
 * Installation
 * Configuration
 * Modes
