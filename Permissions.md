@@ -1,4 +1,4 @@
-## Permission
+## MRTP Wiki - Permission
 
 ##### Permissions for Player
 * `mrtp.teleport.command` - Grants access to the standart teleport command
