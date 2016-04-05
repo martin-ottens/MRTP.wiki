@@ -57,6 +57,7 @@ vault:
 The next setting is also quite important. You can disable the teleporting of players in a specific biome or on a specific block. Remind that you need to fill in values that are understandable to the plugin. All possible values you can find here:
 * [Biomes](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/block/Biome.java)
 * [Blocks](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/Material.java) 
+
 LAVA and VOID are automatically disabled by the Plugin. Here is an Example:
 ```
 disabled:
@@ -68,6 +69,6 @@ disabled:
   - CACTUS
 ```
 
-###### ADVANCED - What are these 'Do not touch'-Values
+##### ADVANCED - What are these 'Do not touch'-Values
 * `version` - The current config version is saved in here. Future updates may can migrate configs.
 * `interrupt` - This value sets how often the algorithm to find a save location will be reapeted. Chaning this value can crash the server or cause problems while a teleport.
