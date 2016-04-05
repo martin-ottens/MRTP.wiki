@@ -35,3 +35,39 @@ The next part is the Message section. Here you can define the most important mes
 * `anticheat` - This message will pe shown if the anticheat-unit will prevent a player from teleporting
 * `sign` - Message shown if a sign was created successfully
 
+The cooldown-settings are very important and strongly recomended. Players will only able to repeat a teleport if they wait the specific time. To activate just set `enabled` to true and `time` to a matching time in seconds. 
+```
+cooldown:
+    enabled: true
+    time: 10
+```
+
+Next section is for anticheat. If set to to true players who burn, swim in lava or water or players who fall down cant use the command to escape from death. Just set `anticheat` to true.
+```
+anticheat: true
+```
+
+If you want to charge players for a teleport you can activate the vault section. If you want to enable you need to install Vault with a matching economysystem. Set `enabled` to true and price to any double value you wish. Example:
+```
+vault:
+  enabled: true
+  price: 10.0
+```
+
+The next setting is also quite important. You can disable the teleporting of players in a specific biome or on a specific block. Remind that you need to fill in values that are understandable to the plugin. All possible values you can find here:
+* [Biomes](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/block/Biome.java)
+* [Blocks](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/Material.java) 
+LAVA and VOID are automatically disabled by the Plugin. Here is an Example:
+```
+disabled:
+  biomes:
+  - OCEAN
+  - RIVER
+  - DEEP_OCEAN
+  blocks:
+  - CACTUS
+```
+
+###### ADVANCED - What are these 'Do not touch'-Values
+* `version` - The current config version is saved in here. Future updates may can migrate configs.
+* `interrupt` - This value sets how often the algorithm to find a save location will be reapeted. Chaning this value can crash the server or cause problems while a teleport.
