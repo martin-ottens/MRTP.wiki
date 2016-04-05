@@ -22,7 +22,7 @@ enabled_worlds:
   - pvp
 ```
 
-Now we will come to the complex part. This is detailed explaines here.
+After setting up this list we will come to the complex part in which you can set up a lots of things for each world. This is detailed explaines [here](https://github.com/steuerungc/mrtp/wiki/modes/).
 
 The next part is the Message section. Here you can define the most important messages. In this part you can use formating codes like &4 for a red or &l for a bold text. Please remind that all messages needs to be sourrounded with ' (sigleqoutes).
 * `prefix` - Text shown before every message
