@@ -67,6 +67,9 @@ disabled:
   blocks:
   - CACTUS
 ```
+##### Problems with your config?
+After setting up you can use `/mrtp reload`. If there is an error in the config `/mrtp` will send a red error message back. Then you can refer to log for futher information!
+
 
 ##### ADVANCED - What are these 'Do not touch'-Values
 * `version` - The current config version is saved in here. Future updates may can migrate configs.
