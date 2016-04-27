@@ -1,1 +1,1 @@
-Current Plugin Version: 0.1 | Current Wiki Version: 0.1 | Get the latest Version at spigotmc.org.
+Current Plugin Version: 1.0-BETA | Current Wiki Version: 1.0-BETA | Get the latest Version at spigotmc.org.
