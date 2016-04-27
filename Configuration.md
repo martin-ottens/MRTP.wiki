@@ -47,18 +47,17 @@ Next section is for anticheat. If set to to true players who burn, swim in lava 
 anticheat: true
 ```
 
-If you want to charge players for a teleport you can activate the vault section. If you want to enable you need to install Vault with a matching economysystem. Set `enabled` to true and price to any double value you wish. Example:
+If you want to charge players for a teleport you can activate the vault section. If you want to enable you need to install Vault with a matching economysystem. Set `enabled` to true. Example:
 ```
 vault:
   enabled: true
-  price: 10.0
 ```
 
 The next setting is also quite important. You can disable the teleporting of players in a specific biome or on a specific block. Remind that you need to fill in values that are understandable to the plugin. All possible values you can find here:
 * [Biomes](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/block/Biome.java)
 * [Blocks](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/src/main/java/org/bukkit/Material.java) 
 
-LAVA and VOID are automatically disabled by the Plugin. Here is an Example:
+LAVA is automatically disabled by the Plugin. Here is an Example:
 ```
 disabled:
   biomes:
