@@ -1,1 +1,1 @@
-Current Plugin Version: 1.0-BETA | Current Wiki Version: 1.0-BETA | Get the latest Version at spigotmc.org.
+Current Plugin Version: 1.0-BETA | Current Wiki Version: 1.0-BETA | Get the latest Version at [Spigot](https://www.spigotmc.org/resources/mrtp-advanced-randomtp-plugin.22488/).
