@@ -10,9 +10,11 @@ MRTP is an advanced RandomTeleport Plugin. You can add multiple worlds and choos
 * [Permissions](https://github.com/steuerungc/mrtp/wiki/permissions)
 
 #### Any Issues? Need Help?
+First you may refer to the [Troubleshooting Page](https://github.com/steuerungc/mrtp/wiki/troubleshooting)
 If you note any issues please refer to the GitHub Issue-Tracker. 
 Disucss about new Features via mail: [plugins@steuerungc.de](mailto:plugins@steuerungc.de) or on Spigotmc.org.
 
 #### Comming Features
 - [x] Setting for Falldown
-- [ ] Cost per World
+- [x] Cost per World
+- [ ] Teleport in Nether
